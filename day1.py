@@ -139,3 +139,99 @@
 # print("removing last element",l1)
 
 
+# student_name=input("Enter your name: ")
+# print(f"my name is :{student_name}")
+# a=25
+# b=15
+# sum=a+b
+# print(sum)
+#
+# college=input("enter your college: ")
+# semister=int(input("enter your semister: "))
+# print(f"my college name is:{college} \n my semister is:{semister}")
+
+
+# number=int(input("enter a number:"))
+# if number%2==0:
+#     print("even")
+# else:
+#     print("odd")
+#
+#
+# number=int(input("enter a number:"))
+# if number>0:
+#      print("positive number")
+# elif number<0:
+#      print("negative number")
+# else:
+#       print("zero")
+
+# marks=int(input("enter your marks:"))
+# if marks>=35:
+#     print("Pass")
+# else:
+#     print("Fail")
+
+
+# n1=int(input("enter the first number"))
+# n2=int(input("enter the second number"))
+# if n1>n2:
+#     print("n1 is greater than n2")
+# elif n1<n2:
+#     print("n1 is less than n2")
+# else:
+#     print("n1 is equal to n2")
+
+
+# age=int(input("enter your age:"))
+# if age>=18:
+#     print("eligible to vote")
+# else:
+#     print("not eligible to vote")
+
+
+
+# number=int(input("Enter a number: "))
+# if number%3==0:
+#     print("divisible by 3")
+# else:
+#     print("not divisible by 3")
+
+
+
+# n1=int(input("enter the first number"))
+# n2=int(input("enter the second number"))
+# n3=int(input("enter the third number"))
+# if n1>n2 and n1>n3:
+#     print("n1 is greater than n2 and n3.")
+# elif  n2>n1 and n2>n3:
+#     print("n2 is greater than n1 and n3.")
+# else:
+#     print("n3 is greater than n1 and n2.")
+
+#
+# marks=int(input("enter your marks:"))
+# if marks>=90 and marks<=100:
+#      print("grade A")
+# elif marks>=75 and marks<=89:
+#      print("grade B")
+# elif marks>=60 and marks<=74:
+#      print("grade C")
+# elif marks>=35 and marks<=59:
+#      print("grade D")
+# elif marks>100 and marks<=0:
+#      print("Invalid choice")
+# else:
+#     print("fail")
+
+
+# nums=[2,4,6,7,8]
+# for n in nums:
+#      if n%2==0:
+#           nums.remove(n)
+# print(nums)
+
+
+
+
+
