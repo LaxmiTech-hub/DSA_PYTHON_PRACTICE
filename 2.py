@@ -21,4 +21,5 @@ print(a/b)
 
 
 print("Good morning")
+print("good afternoon")
 print("good night world!")
