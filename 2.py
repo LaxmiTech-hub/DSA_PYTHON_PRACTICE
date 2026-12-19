@@ -22,6 +22,7 @@ print(a/b)
 
 print("Good morning")
 print("good afternoon")
+print("good evening")
 print("good night world!")
 
 Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
