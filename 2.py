@@ -1,0 +1,45 @@
+
+print("hello")
+print("hello good morning")
+print("hello World!")
+print(1+4)
+
+
+print("hello programers")
+print(65+35)
+print("hello laxmi avvakkkanavr i am studing in gh college haveri")
+
+
+a=int(input("enter a number:))
+b=int(input("enter b number:))
+print(a+b)
+print(a-b)
+print(a*b)
+print(a%b)
+print(a**b)
+print(a//b)
+print(a/b)
+
+
+print("Good morning")
+print("good afternoon")
+print("good evening")
+print("good night world!")
+
+
+
+Inheritance:it is the process of inheriting the profertifies from one class in another class is called Inheritance
+
+types f inheritance
+
+1.single inheritance
+ex:class A:
+       x=10
+   class B(A):
+      y=20
+   b1=B()
+   print(f"{b1.x} \n {b1.y}
+   
+
+Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
+as a beginner i commit this page daily only because to practice daily.
