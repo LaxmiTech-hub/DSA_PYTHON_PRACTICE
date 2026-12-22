@@ -39,6 +39,18 @@ ex:class A:
       y=20
    b1=B()
    print(f"{b1.x} \n {b1.y}
+         
+
+2.multilevel inheritance
+ex:class A:
+      x=10
+   class B(A):
+       y=20
+   class C(A):
+       Z=30
+   c1=C()
+   print(f"{c1.x} \n {c1.Z} \n {c1.y}")
+
    
 
 Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
