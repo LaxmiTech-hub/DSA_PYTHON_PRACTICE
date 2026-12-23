@@ -52,7 +52,7 @@ ex:class A:
    print(f"{c1.x} \n {c1.Z} \n {c1.y}")
 
 #day7
-3.multiple inherutance
+3.multiple inheritance
 ex:class A:
       x=10
     class B:
