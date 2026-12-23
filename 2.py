@@ -51,6 +51,18 @@ ex:class A:
    c1=C()
    print(f"{c1.x} \n {c1.Z} \n {c1.y}")
 
+#day7
+3.multiple inherutance
+ex:class A:
+      x=10
+    class B:
+       y=20
+    class C(A):
+        z=50
+    c1=C()
+    b1=B()
+    print(f"{c1.x} \n {c1.z} \n {b1.y}")
+
    
 
 # Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
