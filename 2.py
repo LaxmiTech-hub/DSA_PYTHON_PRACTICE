@@ -63,7 +63,9 @@ ex:class A:
     b1=B()
     print(f"{c1.x} \n {c1.z} \n {b1.y}"
 
-          4.hirarchical inheritance
+
+#day8
+  4.hirarchical inheritance
 ex:class A:
       x=10
     class B(A):
