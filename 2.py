@@ -57,11 +57,22 @@ ex:class A:
       x=10
     class B:
        y=20
-    class C(A):
+    class C(A,B):
         z=50
     c1=C()
     b1=B()
-    print(f"{c1.x} \n {c1.z} \n {b1.y}")
+    print(f"{c1.x} \n {c1.z} \n {b1.y}"
+
+          4.hirarchical inheritance
+ex:class A:
+      x=10
+    class B(A):
+        y=20
+    class C(A):
+        z=30
+    b1=B()
+    z1=C()
+    print(f"{b1.x} \n {b1.y} \n {c1.z}")
 
    
 
