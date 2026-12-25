@@ -78,10 +78,10 @@ ex:class A:
 
 #day8
 OOPS concepts are:
-1)encapsulation
-2)polymorphism
-3)inheritance
-4)abstraction
+1)Encapsulation
+2)Polymorphism
+3)Inheritance
+4)Abstraction
 
 1)Encapsulation:
 ->it is the process of binding cosde and data together is called Encapsulation
