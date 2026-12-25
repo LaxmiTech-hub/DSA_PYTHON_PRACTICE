@@ -76,6 +76,15 @@ ex:class A:
     z1=C()
     print(f"{b1.x} \n {b1.y} \n {c1.z}")
 
+#day8
+OOPS concepts are:
+1)encapsulation
+2)pollymorphism
+3)inheritance
+4)abstraction
+
+
+
    
 
 # Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
