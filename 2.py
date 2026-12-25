@@ -79,13 +79,21 @@ ex:class A:
 #day8
 OOPS concepts are:
 1)encapsulation
-2)pollymorphism
+2)polymorphism
 3)inheritance
 4)abstraction
 
+1)Encapsulation:
+->it is the process of binding cosde and data together is called Encapsulation
 
+2)Polymorphism:
+->it is a one many forms is called Pollymorphism
 
-   
+3)Inheritance:
+->it is a process of inheriting the properties from one class in anthor class is called inheritance
+
+4)Abstraction:
+->it is the process of hiding the implementation details from external world for security purpose is called Abstraction
 
 # Here i am commiting this 2.py daily because of only to commit daily atleast when we have no to do commit that's why
 # as a beginner i commit this page daily only because to practice daily.
